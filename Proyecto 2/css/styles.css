@@ -1,0 +1,86 @@
+:root{
+    --azul: #326db3;
+    --blanco:#ffffff;
+    --amarillo:#F3C300;
+    --verde:#00aa9e;
+    --rojo:#de0029;
+    --gris:#a8b0b7;
+}
+
+html{
+    font-size: 62.5%;
+}
+
+body{
+    font-size: 2rem;
+    background-color: var(--azul);
+    font-family: Consolas, monospace;
+    color: var(--blanco);
+}
+.svg{
+    display: flex;
+    flex-direction: row;
+    justify-content:center;
+}
+h1{
+    text-align: center;
+    color: var(--rojo);
+    text-transform: uppercase;
+    font-size: 5rem !important; 
+    /*Utilicé important aqui, porque decidí que ese sería el tamaño del titulo
+    esto teniendo en cuenta que en el body el tamaño de letra general es de 2rem
+    que con la conversión o pequeño hack de 1rem=10px serían 20px decidí que para
+    distinguir el titulo h1 sería mejor un 5rem=50px
+    */
+}
+
+h2{
+    text-align:left;
+    color: var(--gris);
+}
+
+h3{
+    text-align: left;
+    color: var(--amarillo);
+}
+.p-arriba{
+    text-align: justify;
+    color:var(--amarillo);
+    text-decoration: none;
+}
+.p-abajo{
+    text-align: justify;
+    color: var(--amarillo);
+    text-decoration: none;
+}
+.quitar a{
+    text-decoration: none;
+    color:inherit;
+}
+.quitar a:hover{
+    text-decoration: underline;
+    color:var(--verde);
+}
+.contenedor{
+    width: 150rem;
+    margin: 0 auto;
+}
+.nav-bg{
+    background-color: var(--amarillo);
+   
+}
+.navegacion-principal{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+.navegacion-principal a{
+    padding : 2.5rem;
+    text-decoration: none;
+    font-size: 2rem;
+    color: var(--azul);
+}
+.navegacion-principal a:hover{
+    background-color: var(--azul);
+    color: var(--amarillo);
+}

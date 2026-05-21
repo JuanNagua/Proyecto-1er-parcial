@@ -1,0 +1,88 @@
+html{
+    font-size: 62.5%;
+}
+legend{
+    font-size: 2rem;
+}
+div{
+    font-size: 1.5rem;
+}
+label{
+    color: rgb(73, 72, 72);
+    font-size: 2rem;
+    margin: 1rem;
+    padding: 1rem;
+}
+h1{
+    color:rgb(16, 126, 237);
+    text-align:center;
+    margin:3rem;
+}
+h2{
+    text-align: center;
+    color: black;
+    margin: 2rem;
+    font-size: 2rem;
+
+}
+h3{
+    text-align: center;
+    color: #006fcd;
+    margin: 2rem;
+    font-size: 3rem;
+
+}
+p{
+    color: white;
+    font-size: large;
+    margin: 3rem;
+
+}
+.p-abajo p{
+    color: black;
+    font-size: 2rem;
+    
+}
+img{
+    width: 153rem;
+    height: auto;
+}
+a{
+    font-size: large;
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+}
+a:hover{
+    color: rgb(170, 169, 167);
+}
+.navegacion-principal{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+.mi-boton {
+  display: block;  
+  margin: 0 auto;       
+  padding: 1rem 2rem;
+  background: #006FCD;
+  color: white;
+}
+.contenedor{
+    text-align: center;
+    margin: 1rem;
+}
+*{
+    margin:0rem;
+    padding:0;
+    box-sizing: border-box;
+}
+.espacio-azul {
+    width: 153rem;
+    height: 10rem;
+    background-color: #006fcd;
+    margin: 0;
+    padding: 0;
+}
+.footer p{
+    color: rgb(99, 97, 97);
+}

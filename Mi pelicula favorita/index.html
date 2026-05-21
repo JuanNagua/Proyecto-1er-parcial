@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi pelicula favorita</title>
+    <link rel="preload" href="css/styles.css" as="style"/>
+    <link href="css/styles.css" rel="stylesheet"/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Bitcount+Prop+Double+Ink:wght@100..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@400;500;600;700;800&family=Bebas+Neue&family=Bitcount+Prop+Double+Ink:wght@100..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@400;500;600;700;800&family=Bebas+Neue&family=Bitcount+Prop+Double+Ink:wght@100..900&family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <styles src="css/styles.css"></styles>
+    <header class="encabezado">
+        <nav id="nav">
+            <h1>John Wick: Chapter 4</h1>
+            <div class="nav-links">
+                <a href="#sinopsis">Sinopsis</a>
+                <a href="imagenes.html">Imágenes</a>
+                <a href="trailer.html">Trailer</a>
+            </div>
+        </nav>
+
+    </header>
+    <main>
+    <section class="fondo info-pelicula">
+        <div class="ficha">
+            <h2>Ficha técnica</h2>
+    <ul>
+      <li><strong>Director:</strong> Chad Stahelski</li>
+      <li><strong>Actores:</strong> Keanu Reeves, Ian McShane</li>
+      <li><strong>Fecha de estreno:</strong> 2023</li>
+      <li><strong>Productora:</strong> Lionsgate</li>
+      <li><strong>Presupuesto:</strong>$100 Millones USD</li>
+    </ul>
+  </div>
+
+  <div class="sinopsis" id="sinopsis">
+    <h2>Sinopsis</h2>
+    <p>
+      Tras sobrevivir a innumerables ataques, John descubre una forma de ganar su libertad, 
+      pero para conseguirla debe enfrentarse al despiadado Marqués de Gramont, 
+      un enemigo con enorme poder e influencia.
+    </p>
+  </div>
+    </section>
+
+    <section id="review">
+  <h2>Envíanos tu Review</h2>
+  <form id="form-review">
+    <fieldset>
+      <legend>Reviews</legend>
+
+      <div class="fila">
+        <div class="campo">
+          <label for="nombre">Nombre:</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Nombre" required/> 
+        </div>
+        <div class="campo">
+          <label for="apellido">Apellido:</label>
+          <input type="text" id="apellido" name="apellido" placeholder="Apellido" required/> 
+        </div>
+      </div>
+
+      <div class="campo">
+        <label for="correo">Correo:</label>
+        <input type="email" id="correo" name="correo" placeholder="Correo" required/>
+      </div>
+
+      <div class="campo">
+        <label for="comentario">Comentario:</label>
+        <textarea id="comentario" name="comentario" required></textarea>
+      </div>
+
+      <div class="campo">
+        <input type="submit" value="Enviar Review"/>
+      </div>
+    </fieldset>
+  </form>
+</section>
+
+    </main>
+    <footer class="footer">
+        <p>Todos los derechos reservados. Juan Carlos Nagua Jaramillo</p>
+    </footer>
+    <script src="js/scripts.js"></script>
+</body>
+</html>
